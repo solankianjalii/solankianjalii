@@ -22,7 +22,6 @@ I enjoy learning by building projects, solving problems, and continuously improv
 ### 🚀 Projects
 - **Coral Bracelet:** Handmade Accessories E-commerce Website
 - **Pustakalya:** Online Book Marketplace
-- **Retail Sales Demand Forecasting:** Machine Learning Project
 - **Sentiment Analysis:** Social Media Sentiment Classification
 
 ### 💼 Experience & Activities
